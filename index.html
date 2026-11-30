@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Акинатор — предметы мебели</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="knowledge.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <h1>Акинатор — предметы мебели</h1>
+  <p>Лабораторная работа № 1. Вариант 14.</p>
+
+  <div class="menu">
+    <button id="game-button">Угадывание</button>
+    <button id="check-button">Проверка</button>
+    <button id="knowledge-button">База знаний</button>
+  </div>
+
+  <section id="game-view" class="panel">
+    <h2 id="game-title">Загадайте предмет мебели</h2>
+    <div id="game-main"></div>
+    <div id="game-actions"></div>
+    <p><button id="why-button" hidden>Почему такой ответ?</button></p>
+    <div id="explanation" hidden></div>
+  </section>
+
+  <section id="knowledge-view" class="panel" hidden>
+    <h2>База знаний</h2>
+    <p id="counts"></p>
+    <label for="search">Название предмета:</label>
+    <input id="search" type="text">
+    <button id="find-button">Найти</button>
+    <div id="search-result"></div>
+
+    <h3>Вся база знаний</h3>
+    <div id="tree"></div>
+  </section>
+</body>
+</html>
